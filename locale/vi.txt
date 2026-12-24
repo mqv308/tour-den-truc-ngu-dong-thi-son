@@ -1,0 +1,238 @@
+#: locale=vi
+
+## Action
+
+### URL
+PopupWebFrameBehaviour_B60C3575_A6BE_2C1A_41BE_674B9302306B.url = https://maps.google.com/maps?q=%C4%90%E1%BB%81n%20Tr%C3%BAc%20-%20Ng%C5%A9%20%C4%90%E1%BB%99ng%20Thi%20S%C6%A1n&t=h&z=16&hl=vi&output=embed
+
+## Hotspot
+
+### Tooltip
+HotspotPanoramaOverlayArea_D38FB17E_4C62_4F46_B11B_50C8C169ACD4.toolTip = Am thờ nhỏ trong sân đền
+HotspotPanoramaOverlayArea_2E25BBEB_CFDC_41DF_82CE_A371BB7E2CA4.toolTip = Ban thờ chính ở Tiền đường
+HotspotPanoramaOverlayArea_CE04F477_80CC_4795_8C96_AD79FED05005.toolTip = Ban thờ gian tây
+HotspotPanoramaOverlayArea_ED7A384A_2793_4933_9BDA_2B058711966F.toolTip = Ban thờ gian đông
+HotspotPanoramaOverlayArea_1392D251_A147_4C1B_BB96_3AC3F6A840E5.toolTip = Ban thờ trong nhà gỗ
+HotspotPanoramaOverlayArea_18276DD7_DB99_46E3_AA22_1DB3F5673795.toolTip = Bàn lễ trước Hậu cung
+HotspotPanoramaOverlayArea_AF02FFCB_2F48_4CC1_9451_8D80D1FABC45.toolTip = Bên trong miếu
+HotspotPanoramaOverlayArea_1BD1DA11_D069_4AF5_987C_DD81F9DC1A7A.toolTip = Bên trong nhà gỗ
+HotspotPanoramaOverlayArea_B1B6F58F_CC71_4677_8B83_C0B0A08A7085.toolTip = Bình phong bờ sông Đáy
+HotspotPanoramaOverlayArea_1B4DD3C5_31D1_4904_89E6_704CE970634B.toolTip = Bình phong bờ sông Đáy
+HotspotPanoramaOverlayArea_549E6971_3782_412F_A70F_A7E1B133ABA4.toolTip = Bậc thang gần đỉnh
+HotspotPanoramaOverlayArea_9847EDD0_04A7_458A_8058_437CE5AE9F6B.toolTip = Bậc thang gần đỉnh
+HotspotPanoramaOverlayArea_D8C44887_5F80_40A6_B118_044BD49A3C6E.toolTip = Bậc đá lên núi Cấm
+HotspotPanoramaOverlayArea_B6510E3E_9E86_4C39_B25F_1722CD6FB617.toolTip = Bậc đá lên núi Cấm
+HotspotPanoramaOverlayArea_A8526D5F_DD4E_41DD_9D3D_778840596D0E.toolTip = Bậc đá lên núi Cấm
+HotspotPanoramaOverlayArea_23B4329F_48DD_40E6_99F0_C9773E5E8E84.toolTip = Bằng công nhận di tích Lịch sử - Văn hóa
+HotspotPanoramaOverlayArea_AAC0798E_845D_4875_A016_8D56374414E7.toolTip = Chòi nghỉ chân
+HotspotPanoramaOverlayArea_5172852D_17D3_43DF_B689_2AC63BF8F3D5.toolTip = Chứng nhận Hát Dậm Quyển Sơn
+HotspotPanoramaOverlayArea_30864DDB_65EF_48C1_888F_6ADA64787808.toolTip = Cổng khu du lịch
+HotspotPanoramaOverlayArea_29EF9304_7F22_4CAD_AA19_010CF4B515D9.toolTip = Cổng phía tây bờ sông
+HotspotPanoramaOverlayArea_BAF3CB88_578F_43E5_8726_F99D874A98FC.toolTip = Cổng phía tây bờ sông
+HotspotPanoramaOverlayArea_734018F8_A0A7_416C_8678_D5B34B7642E8.toolTip = Cổng phía tây bờ sông
+HotspotPanoramaOverlayArea_158CA1CD_60BC_4084_B7BF_AE2B4C48C6F2.toolTip = Cổng phía đông bờ sông
+HotspotPanoramaOverlayArea_B9FAF608_7D33_4BF6_AEC6_1456B6158D4F.toolTip = Cổng phía đông bờ sông
+HotspotPanoramaOverlayArea_3A48548C_BD70_4EB8_ADD5_4D756E1F8854.toolTip = Cổng phía đông bờ sông
+HotspotPanoramaOverlayArea_33AE04E0_9537_422C_93D7_0C84780DD717.toolTip = Góc sân phía tây
+HotspotPanoramaOverlayArea_B666F087_76F5_4B2B_A2D5_9F325E2305BC.toolTip = Hiên nhà phía đông
+HotspotPanoramaOverlayArea_24DA2770_6C27_4CFA_9DF3_04EDB251E4F4.toolTip = Hậu cung - phía tây
+HotspotPanoramaOverlayArea_26F4A8CE_38BE_40FE_A3C6_DB08C31BDEB9.toolTip = Hậu cung - phía tây
+HotspotPanoramaOverlayArea_DC47BF2A_49CA_46E1_AC81_281F54D45B32.toolTip = Hậu cung - phía tây
+HotspotPanoramaOverlayArea_AAD104B0_EB27_47CD_A69B_52A52DB83361.toolTip = Hậu cung - phía đông
+HotspotPanoramaOverlayArea_C1472C46_BF62_4ED9_A6E1_E743C02C183E.toolTip = Hậu cung - phía đông
+HotspotPanoramaOverlayArea_95CD2DAD_3EBF_489A_8A58_7FFD7DA051DE.toolTip = Hậu cung - phía đông
+HotspotPanoramaOverlayArea_06B1BFC2_125C_4674_B655_A16D5E6F2FD4.toolTip = Lối nhỏ trong rừng trúc
+HotspotPanoramaOverlayArea_26BE2944_EB85_4198_84B6_9932BCC0857D.toolTip = Lối nhỏ trong rừng trúc
+HotspotPanoramaOverlayArea_E037519C_B3A9_4DE9_9925_D62C5E5C0370.toolTip = Lối nhỏ trong rừng trúc
+HotspotPanoramaOverlayArea_9A9F0F9E_9A1D_4743_98A4_C7485FD1B194.toolTip = Lối vào cổng bên
+HotspotPanoramaOverlayArea_2EF16F81_43B6_4740_8F39_DBC989245909.toolTip = Lối vào cổng bên
+HotspotPanoramaOverlayArea_4B46A292_6E90_479A_B593_75C8B52207BC.toolTip = Lối vào cổng bên
+HotspotPanoramaOverlayArea_FE5B6DD3_F4C2_49F5_8C7E_993C5C41E020.toolTip = Ngã tư rừng trúc
+HotspotPanoramaOverlayArea_74190F8A_2AD9_4C86_9DD9_4328B6C709FB.toolTip = Ngã tư rừng trúc
+HotspotPanoramaOverlayArea_B008A260_CDE2_42ED_BAE5_480D8E7CEDF0.toolTip = Ngã tư rừng trúc
+HotspotPanoramaOverlayArea_C1CEDD18_4BA1_4303_8F48_3ED4A3F7AE31.toolTip = Sân bên hông đền
+HotspotPanoramaOverlayArea_4EFFD017_E816_4F0C_8BB6_5FB651D3EB44.toolTip = Sân bên hông đền
+HotspotPanoramaOverlayArea_72284DB4_0F06_4855_B1A5_F4D293F8B8E8.toolTip = Sân bên hông đền
+HotspotPanoramaOverlayArea_A5ACFF5B_74E3_4B50_8E5F_3B7E2DE86E92.toolTip = Sân bình phong chữ Thọ
+HotspotPanoramaOverlayArea_D900D844_7722_4767_A708_B53A4070025F.toolTip = Sân bình phong chữ Thọ
+HotspotPanoramaOverlayArea_70E52D94_2673_4FE3_9F75_E711A1FB30EC.toolTip = Sân bình phong chữ Thọ
+HotspotPanoramaOverlayArea_8835A38C_3640_4B69_9B46_C9EC16EB7873.toolTip = Sân chính Đền Trúc
+HotspotPanoramaOverlayArea_CAF9E940_A55F_4E2C_812B_A519CC221DCA.toolTip = Sân chính Đền Trúc
+HotspotPanoramaOverlayArea_81E4EE2A_6208_40D5_9B2D_9E0839FE1BCB.toolTip = Sân chính Đền Trúc
+HotspotPanoramaOverlayArea_B45EF7D7_AA1B_4F38_AF18_0DD8E01D58F6.toolTip = Sân chính Đền Trúc
+HotspotPanoramaOverlayArea_CA5E9FF9_D94F_4C96_8666_0E75A530E530.toolTip = Sân chính Đền Trúc
+HotspotPanoramaOverlayArea_332B3255_A232_43BB_86B2_840DD1F80E76.toolTip = Sân nhà gỗ
+HotspotPanoramaOverlayArea_C6EED9AB_407B_4DD0_A03F_001C768D9EF1.toolTip = Sân nhà gỗ
+HotspotPanoramaOverlayArea_8B7A2FF3_F8ED_4598_806A_A39474F4C932.toolTip = Sân trong - phía tây
+HotspotPanoramaOverlayArea_22D5B74F_0B94_4B4C_84EB_492F1527AD0A.toolTip = Sân trong - phía tây
+HotspotPanoramaOverlayArea_3993D510_1DCE_411B_AB9D_3434A2E379F1.toolTip = Sân trong - phía tây
+HotspotPanoramaOverlayArea_71B7156E_7BF0_4367_8F85_5124EA333AA1.toolTip = Sân trong - phía đông
+HotspotPanoramaOverlayArea_05E36776_0761_47AC_8E98_B2629F6E3210.toolTip = Sân trong - phía đông
+HotspotPanoramaOverlayArea_8CC5B5C7_8AD2_4456_9BD6_B2093737AF80.toolTip = Sân trong - phía đông
+HotspotPanoramaOverlayArea_17B31210_3F88_4221_A105_20DE2D4C6D94.toolTip = Sân trong - trước Hậu cung
+HotspotPanoramaOverlayArea_63BBC4F4_3FC3_4742_B097_31DBD12EC216.toolTip = Sân trong - trước Hậu cung
+HotspotPanoramaOverlayArea_E839CAA5_9370_4B40_AD39_539DCD2F1BD6.toolTip = Sân đón khách
+HotspotPanoramaOverlayArea_8E0A74D4_EBB9_4733_8C59_A8A42B3013D4.toolTip = Sân đón khách
+HotspotPanoramaOverlayArea_6CF5B802_0C4F_4A5D_9706_F48D12668AC8.toolTip = Sân đón khách
+HotspotPanoramaOverlayArea_36DF83A7_8889_4049_B2BA_2BD6D3839DB1.toolTip = Sân đón khách
+HotspotPanoramaOverlayArea_C82E9E8B_E97E_4D99_B105_B0AE9E7905B1.toolTip = Sân đền - am thờ nhỏ
+HotspotPanoramaOverlayArea_0D5C8582_E0EF_4D19_84DD_B75F35575230.toolTip = Sân đền - am thờ nhỏ
+HotspotPanoramaOverlayArea_AEBA7DF6_C3D0_47B8_98CB_E6F352F9D4D0.toolTip = Sân đền - gốc đa cổ
+HotspotPanoramaOverlayArea_E1462226_74A7_4B24_8AC3_F292CAA71DF6.toolTip = Sân đền - gốc đa cổ
+HotspotPanoramaOverlayArea_3F6C98B1_EF4A_40F1_B7F1_1E0328E15E03.toolTip = Sân đền - gốc đa cổ
+HotspotPanoramaOverlayArea_61E80082_4AC5_4B27_B536_A8B0A72380B8.toolTip = Tiền đường - ban thờ chính
+HotspotPanoramaOverlayArea_B16B2236_96EC_4525_B0B4_109C535236E4.toolTip = Tiền đường - ban thờ chính
+HotspotPanoramaOverlayArea_6838A465_A791_4DEB_86CE_6B215BD9DD6B.toolTip = Tiền đường - ban thờ chính
+HotspotPanoramaOverlayArea_47857CB4_6EDE_4CBD_B64F_09FFBFBBB59C.toolTip = Tiền đường - gian tây
+HotspotPanoramaOverlayArea_65A7C2D7_9714_450F_BD4F_DD2379D323AC.toolTip = Tiền đường - gian tây
+HotspotPanoramaOverlayArea_8A272390_92FD_4ABF_8C4E_7D9E1CD9699B.toolTip = Tiền đường - gian tây
+HotspotPanoramaOverlayArea_ECE15906_5471_42F8_8FE7_0EFFCC59DF8F.toolTip = Tiền đường - gian tây
+HotspotPanoramaOverlayArea_A624AC35_A524_4691_BC2D_C697137692BE.toolTip = Tiền đường - gian đông
+HotspotPanoramaOverlayArea_4EB8B086_96CF_49EA_8284_5FA1D86AA38B.toolTip = Tiền đường - gian đông
+HotspotPanoramaOverlayArea_3ECEBD0A_03B1_4507_9F41_020282167432.toolTip = Tiền đường - gian đông
+HotspotPanoramaOverlayArea_61C9157B_9F47_4CA3_81AF_F1367C543B9E.toolTip = Vườn hoa
+HotspotPanoramaOverlayArea_6B88CBFA_5EF8_46C8_9EFF_3DFDA6562B5D.toolTip = Vườn hoa
+HotspotPanoramaOverlayArea_941174AE_325A_484E_9E7F_0CE8E49B3D07.toolTip = Đường núi - bậc dốc
+HotspotPanoramaOverlayArea_92F8B28E_DCD0_4C38_96D2_92A0D5BFF630.toolTip = Đường núi - bậc dốc
+HotspotPanoramaOverlayArea_1C779362_B20E_4521_8AE4_0FFBBBB9CC3F.toolTip = Đường núi - vách đá
+HotspotPanoramaOverlayArea_68E548C0_B974_4850_BE48_37474294D379.toolTip = Đường núi - vách đá
+HotspotPanoramaOverlayArea_85697A9E_3F11_410A_8AED_2E2B6EDBD87C.toolTip = Đường trúc trước miếu
+HotspotPanoramaOverlayArea_A5BDDFBA_2939_4FA5_9BD5_5F283A367A8B.toolTip = Đường trúc trước miếu
+HotspotPanoramaOverlayArea_B9FA574E_3A35_44A2_95F1_0B98D407EF86.toolTip = Đường trúc trước miếu
+HotspotPanoramaOverlayArea_37B7F11F_0FC4_4D45_B851_20CA5A995665.toolTip = Đường trúc trước miếu
+HotspotPanoramaOverlayArea_E1D1FF29_A8AE_439D_A8E9_A2A095182715.toolTip = Đỉnh núi - góc tây bắc
+HotspotPanoramaOverlayArea_DB399C4E_73A0_4717_92E6_2ABE243E0A26.toolTip = Đỉnh núi - góc tây bắc
+HotspotPanoramaOverlayArea_09294CD2_81BA_4023_9102_8408A4D818FB.toolTip = Đỉnh núi - góc tây nam
+HotspotPanoramaOverlayArea_AD867A0C_6DBA_4599_98C8_F1A5662C9C95.toolTip = Đỉnh núi - góc tây nam
+HotspotPanoramaOverlayArea_A0CC9F70_DF50_4AD9_9E19_584942095271.toolTip = Đỉnh núi - góc đông bắc
+HotspotPanoramaOverlayArea_A736609D_E5F5_4C72_8378_6C29401BA045.toolTip = Đỉnh núi - góc đông bắc
+HotspotPanoramaOverlayArea_3AF3EA95_50C4_4369_AAE5_E4E40CBF8EE3.toolTip = Đỉnh núi - góc đông bắc
+HotspotPanoramaOverlayArea_CE07410A_2381_438A_AE08_77A3C305C8D5.toolTip = Đỉnh núi - góc đông nam
+HotspotPanoramaOverlayArea_DC810011_7C18_4DDB_B55B_F48AD508ABE1.toolTip = Đỉnh núi - góc đông nam
+HotspotPanoramaOverlayArea_A8443C99_877C_4EF5_94A6_8B510DBE9CF0.toolTip = Đỉnh núi - ngắm sông Đáy
+HotspotPanoramaOverlayArea_926A9D8C_D9EC_4D42_A7E8_30E16CF7C4C7.toolTip = Đỉnh núi - ngắm sông Đáy
+
+## Media
+
+### Image
+imlevel_BD4D60E8_A6BE_640A_41C2_9A2F9EB5E585.url = media/popup_04FB9282_DB90_40C1_BA2F_2664963E3D99_vi_0_0.jpg
+imlevel_BD4350E9_A6BE_640A_41D8_73C5DE1F0074.url = media/popup_04FB9282_DB90_40C1_BA2F_2664963E3D99_vi_0_1.jpg
+imlevel_BD4360E9_A6BE_640A_41D2_C918089E8E68.url = media/popup_04FB9282_DB90_40C1_BA2F_2664963E3D99_vi_0_2.jpg
+imlevel_BD47CF83_A6BE_1CFE_41DC_11DB1425A7E9.url = media/popup_2ABBAECA_C5D9_4F75_9EDD_C6F5F3D843CE_vi_0_0.jpg
+imlevel_BD473F83_A6BE_1CFE_41A2_FF83B014E391.url = media/popup_2ABBAECA_C5D9_4F75_9EDD_C6F5F3D843CE_vi_0_1.jpg
+imlevel_BD472F84_A6BE_1CFA_41B4_D8DE23EC4568.url = media/popup_2ABBAECA_C5D9_4F75_9EDD_C6F5F3D843CE_vi_0_2.jpg
+imlevel_BD471F84_A6BE_1CFA_41D7_44DFA4AE1E0C.url = media/popup_2ABBAECA_C5D9_4F75_9EDD_C6F5F3D843CE_vi_0_3.jpg
+imlevel_BD31A442_A6BE_6C7E_41BD_7B77B8E87C0A.url = media/popup_69D7C88C_6442_4557_B1EB_1A3884F1674B_vi_0_0.jpg
+imlevel_BD31B442_A6BE_6C7E_4174_5EEDE7C7CE45.url = media/popup_69D7C88C_6442_4557_B1EB_1A3884F1674B_vi_0_1.jpg
+imlevel_BD314442_A6BE_6C7E_41E0_A7FDF26EBB0C.url = media/popup_69D7C88C_6442_4557_B1EB_1A3884F1674B_vi_0_2.jpg
+imlevel_BD315442_A6BE_6C7E_41B3_38F4BAD1B7A3.url = media/popup_69D7C88C_6442_4557_B1EB_1A3884F1674B_vi_0_3.jpg
+imlevel_BD3DE5EC_A6BE_6C0A_41C9_8BFFFB8FD976.url = media/popup_70A99FBA_5D15_4BE2_AF88_FB71C5105843_vi_0_0.jpg
+imlevel_BD3DF5ED_A6BE_6C0A_41DB_E6B282F29823.url = media/popup_70A99FBA_5D15_4BE2_AF88_FB71C5105843_vi_0_1.jpg
+imlevel_BD3D85ED_A6BE_6C0A_41D1_FD0AB06C226D.url = media/popup_70A99FBA_5D15_4BE2_AF88_FB71C5105843_vi_0_2.jpg
+imlevel_BD3DA5ED_A6BE_6C0A_41B4_5FCDE40BE3F3.url = media/popup_70A99FBA_5D15_4BE2_AF88_FB71C5105843_vi_0_3.jpg
+imlevel_BD2FEAFB_A6BE_640E_41D4_307DD6C5C8F3.url = media/popup_75A7B8C0_5C33_45AB_ADCA_BDF5E5C1A7F0_vi_0_0.jpg
+imlevel_BD2FFAFC_A6BE_6409_41A1_3D3A8F61F070.url = media/popup_75A7B8C0_5C33_45AB_ADCA_BDF5E5C1A7F0_vi_0_1.jpg
+imlevel_BD2F8AFC_A6BE_6409_41CA_B9B8571C983F.url = media/popup_75A7B8C0_5C33_45AB_ADCA_BDF5E5C1A7F0_vi_0_2.jpg
+imlevel_BD2F9AFC_A6BE_6409_41E1_32088F885E4A.url = media/popup_75A7B8C0_5C33_45AB_ADCA_BDF5E5C1A7F0_vi_0_3.jpg
+imlevel_BD20392E_A6BE_6406_41C6_CFF6A0BD73E0.url = media/popup_B99FC286_505B_4DED_B1C2_BCD7F7CD8148_vi_0_0.jpg
+imlevel_BD23C92F_A6BE_6407_41DD_09B8EA7B8076.url = media/popup_B99FC286_505B_4DED_B1C2_BCD7F7CD8148_vi_0_1.jpg
+imlevel_BD23D92F_A6BE_6407_41DC_34E44E0C342B.url = media/popup_B99FC286_505B_4DED_B1C2_BCD7F7CD8148_vi_0_2.jpg
+imlevel_BD23E92F_A6BE_6407_41B4_E31B61405C62.url = media/popup_B99FC286_505B_4DED_B1C2_BCD7F7CD8148_vi_0_3.jpg
+imlevel_BD49A299_A6BE_640A_41D1_7D45F638F354.url = media/popup_DB142977_373E_4B94_9116_F8A9AD2EADCE_vi_0_0.jpg
+imlevel_BD49B299_A6BE_640A_41D5_3A8DCC336C1E.url = media/popup_DB142977_373E_4B94_9116_F8A9AD2EADCE_vi_0_1.jpg
+imlevel_BD494299_A6BE_640A_41E0_FB6195FB35F4.url = media/popup_DB142977_373E_4B94_9116_F8A9AD2EADCE_vi_0_2.jpg
+imlevel_BD495299_A6BE_640A_41D3_D01210805F86.url = media/popup_DB142977_373E_4B94_9116_F8A9AD2EADCE_vi_0_3.jpg
+imlevel_BD385766_A6BE_6C06_41D1_3A19E6903FB8.url = media/popup_E3460A9D_FCB4_4943_8882_F34FAE9A76AF_vi_0_0.jpg
+imlevel_BD386766_A6BE_6C06_4193_793D099EC914.url = media/popup_E3460A9D_FCB4_4943_8882_F34FAE9A76AF_vi_0_1.jpg
+imlevel_BD387766_A6BE_6C06_41C0_C0C130F57C5D.url = media/popup_E3460A9D_FCB4_4943_8882_F34FAE9A76AF_vi_0_2.jpg
+imlevel_BD380767_A6BE_6C07_414D_7965BF8F276B.url = media/popup_E3460A9D_FCB4_4943_8882_F34FAE9A76AF_vi_0_3.jpg
+
+### Popup Image
+
+### Title
+album_B7D4FC36_A6BA_1C19_41E1_AFB5903E3271_0.label = Am thờ nhỏ trong sân đền
+album_B7D4FC36_A6BA_1C19_41E1_AFB5903E3271_3.label = Ban thờ chính ở Tiền đường
+album_B7D4FC36_A6BA_1C19_41E1_AFB5903E3271_8.label = Ban thờ gian tây
+album_B7D4FC36_A6BA_1C19_41E1_AFB5903E3271_9.label = Ban thờ gian đông
+album_B7D4FC36_A6BA_1C19_41E1_AFB5903E3271_1.label = Ban thờ trong nhà gỗ
+album_B7D4FC36_A6BA_1C19_41E1_AFB5903E3271_7.label = Bàn lễ trước Hậu cung
+panorama_AC68966D_A6AA_EC0A_41E1_3ABE6A2A94B6.label = Bên trong miếu
+panorama_AC6BDFF5_A6AA_3C1B_41DF_C0E1D78F70F3.label = Bên trong nhà gỗ
+panorama_AC32BF99_A6AE_1C0B_41DC_D3045D1FB145.label = Bình phong bờ sông Đáy
+panorama_AC32BB6D_A6AE_240B_41E4_920519B56EAB.label = Bậc thang gần đỉnh
+panorama_AC32FC4D_A6AE_1C0B_41E1_8D981330CA71.label = Bậc đá lên núi Cấm
+album_B7D4FC36_A6BA_1C19_41E1_AFB5903E3271_5.label = Bằng công nhận di tích Lịch sử - Văn hóa
+panorama_AC32E44C_A6AE_6C09_41E4_977705960F10.label = Chòi nghỉ chân
+album_B7D4FC36_A6BA_1C19_41E1_AFB5903E3271_6.label = Chứng nhận Hát Dậm Quyển Sơn
+panorama_AC5B98A8_A6AE_E409_41C7_83D3B592147F.label = Cổng khu du lịch
+panorama_AC337800_A6AF_E3F9_41E3_66264C00479C.label = Cổng phía tây bờ sông
+panorama_AC335043_A6AF_E47F_41B4_5DBD1C62DD43.label = Cổng phía đông bờ sông
+album_B7D4FC36_A6BA_1C19_41E1_AFB5903E3271_2.label = Gian thờ trong nhà gỗ
+panorama_AC68A73E_A6AA_2C06_41E0_96E8F3847650.label = Góc sân phía tây
+panorama_AC68DE87_A6AA_1C07_41DB_563EB2FC5FB2.label = Hiên nhà phía đông
+panorama_AC6BA0D8_A6AA_240A_41DC_1B9DEA808282.label = Hậu cung - phía tây
+panorama_AC6BC87A_A6AA_240E_41C7_F5886859C50D.label = Hậu cung - phía đông
+panorama_AC68AE2C_A6AA_1C09_41CF_D25233A1AEFE.label = Lối nhỏ trong rừng trúc
+panorama_AC33B866_A6AF_E439_41B1_5EB5EA15FD04.label = Lối vào cổng bên
+panorama_AC68FF1A_A6AA_3C09_41D4_2BA012B1A874.label = Ngã tư rừng trúc
+panorama_AC6B8EB9_A6AA_1C0A_41E3_00E882B36969.label = Sân bên hông đền
+panorama_AC68AED1_A6AA_FC1B_41E2_E2ED89637FA6.label = Sân bình phong chữ Thọ
+panorama_AC32B57E_A6AE_2C09_41B1_96B58875ACBC.label = Sân chính Đền Trúc
+panorama_AC6BE73C_A6AA_2C0A_41E2_B4D7E9407E86.label = Sân nhà gỗ
+panorama_AC6B395F_A6AA_6406_41D0_25A001250353.label = Sân trong - phía tây
+panorama_AC6BAA66_A6AA_6439_41E4_8268A4EFBBCE.label = Sân trong - phía đông
+panorama_AC686212_A6AA_641E_41E4_A7E958D73EB5.label = Sân trong - trước Hậu cung
+panorama_AC68D649_A6AA_6C0A_41BC_172913E93D1D.label = Sân đón khách
+panorama_AC32CE48_A6AE_3C09_41DA_1C8E56F2386A.label = Sân đền - am thờ nhỏ
+panorama_AC329740_A6AE_2C7A_41B2_DF79AABCD2AE.label = Sân đền - gốc đa cổ
+photo_7C2BBF6E_BAD2_482D_B3B3_3BD3642144C7.label = Sơ đồ
+album_B7D4FC36_A6BA_1C19_41E1_AFB5903E3271.label = Thư viện ảnh
+panorama_AC3340DE_A6AE_2406_41D5_10F4B0FD58C3.label = Tiền đường - ban thờ chính
+panorama_AC685261_A6AA_643A_41BD_75D40AE5E0B5.label = Tiền đường - gian tây
+panorama_AA9A49F8_A6AA_2409_41CD_7914090700E8.label = Tiền đường - gian đông
+album_B7D4FC36_A6BA_1C19_41E1_AFB5903E3271_4.label = Tiền đường nhìn từ cửa giữa
+panorama_AC6886B7_A6AA_2C06_41C9_D2B636145605.label = Vườn hoa
+photo_A94CC105_A6BE_65FA_41E1_78EB4BC35C59.label = cong_den
+panorama_AC32D34D_A6AE_640B_41DC_28DB938E90F2.label = Đường núi - bậc dốc
+panorama_AC32CBB6_A6AE_6419_41C0_BE25D79723C2.label = Đường núi - vách đá
+panorama_AC6B5625_A6AA_EC3A_41D0_DBD16AD2F8EB.label = Đường trúc trước miếu
+panorama_AC318D36_A6AE_1C06_41A3_9D44A7C2EA6F.label = Đỉnh núi - góc tây bắc
+panorama_AC328413_A6AE_2C1E_41D9_85080450C431.label = Đỉnh núi - góc tây nam
+panorama_AC3174F7_A6AE_2C07_41CB_78EDD2232D2A.label = Đỉnh núi - góc đông bắc
+panorama_AC314CCB_A6AE_3C0E_41C1_66A0C29D3953.label = Đỉnh núi - góc đông nam
+panorama_AC331538_A6AE_EC09_41C1_BDCE192498F4.label = Đỉnh núi - ngắm sông Đáy
+
+## Popup
+
+### Body
+htmlText_B7A37F33_A6BE_1C1F_41E1_CC550388EDE3.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:6px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:6px;font-family:Arial, Helvetica, sans-serif;">ﾠ</SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#2B2B2B;font-size:16px;font-family:Arial, Helvetica, sans-serif;">Đền Trúc nằm dưới chân núi Cấm, quay mặt ra sông Đáy, thuộc vùng Thi Sơn, Kim Bảng xưa, nay là tỉnh Ninh Bình.</SPAN></DIV><DIV STYLE="text-align:left;font-size:6px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:6px;font-family:Arial, Helvetica, sans-serif;">ﾠ</SPAN></DIV><DIV STYLE="text-align:left;font-size:19px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#144230;font-size:19px;font-family:Arial, Helvetica, sans-serif;"><B>Sự tích</B></SPAN></DIV><DIV STYLE="text-align:left;font-size:6px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:6px;font-family:Arial, Helvetica, sans-serif;">ﾠ</SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#2B2B2B;font-size:16px;font-family:Arial, Helvetica, sans-serif;">Năm 1069, Thái úy Lý Thường Kiệt đưa quân đi đường thủy đánh Chiêm Thành. Theo truyền thuyết, khi thuyền qua khúc sông này, một trận gió lớn bẻ gãy cột buồm và cuốn lá cờ đại lên đỉnh núi. Ông cho quân nghỉ lại, đêm mơ thấy hai vị thần hứa giúp sức. Ngọn núi từ đó mang tên Cuốn Sơn, nghĩa là núi cuốn cờ.</SPAN></DIV><DIV STYLE="text-align:left;font-size:6px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:6px;font-family:Arial, Helvetica, sans-serif;">ﾠ</SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#2B2B2B;font-size:16px;font-family:Arial, Helvetica, sans-serif;">Thắng trận trở về, ông dừng quân bên rừng trúc, sửa lại miếu và mở hội cùng dân làng. Ông cũng dạy dân trồng dâu, nuôi tằm, dệt vải và hát Dậm. Từ năm 1117, người dân lập đền thờ ông tại đây.</SPAN></DIV><DIV STYLE="text-align:left;font-size:6px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:6px;font-family:Arial, Helvetica, sans-serif;">ﾠ</SPAN></DIV><DIV STYLE="text-align:left;font-size:19px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#144230;font-size:19px;font-family:Arial, Helvetica, sans-serif;"><B>Kiến trúc</B></SPAN></DIV><DIV STYLE="text-align:left;font-size:6px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:6px;font-family:Arial, Helvetica, sans-serif;">ﾠ</SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#2B2B2B;font-size:16px;font-family:Arial, Helvetica, sans-serif;">Đền xây theo hình chữ Đinh, có 5 gian Tiền đường và 3 gian Hậu cung bằng gỗ lim, mái lợp ngói nam. Cửa gỗ chạm tứ linh, tứ quý. Sân nhỏ trước Hậu cung có đôi rồng đá, một con phong cách thời Lý, một con thời Trần. Hậu cung thờ Lý Thường Kiệt cùng Mẫu hậu và Công chúa, còn giữ hơn 30 đạo sắc phong.</SPAN></DIV><DIV STYLE="text-align:left;font-size:6px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:6px;font-family:Arial, Helvetica, sans-serif;">ﾠ</SPAN></DIV><DIV STYLE="text-align:left;font-size:19px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#144230;font-size:19px;font-family:Arial, Helvetica, sans-serif;"><B>Giá trị</B></SPAN></DIV><DIV STYLE="text-align:left;font-size:6px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:6px;font-family:Arial, Helvetica, sans-serif;">ﾠ</SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#2B2B2B;font-size:16px;font-family:Arial, Helvetica, sans-serif;">Di tích được công nhận cấp quốc gia năm 1994. Lễ hội và hát Dậm được tổ chức vào dịp đầu xuân.</SPAN></DIV><DIV STYLE="text-align:left;font-size:6px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:6px;font-family:Arial, Helvetica, sans-serif;">ﾠ</SPAN></DIV><DIV STYLE="text-align:left;font-size:19px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#144230;font-size:19px;font-family:Arial, Helvetica, sans-serif;"><B>Cách tham quan</B></SPAN></DIV><DIV STYLE="text-align:left;font-size:6px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:6px;font-family:Arial, Helvetica, sans-serif;">ﾠ</SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#2B2B2B;font-size:16px;font-family:Arial, Helvetica, sans-serif;">Bấm mũi tên trên mặt đất để đi tới điểm kế tiếp. Bấm biểu tượng máy ảnh màu vàng để xem ảnh chi tiết. Mở Sơ đồ để biết mình đang ở đâu trong khu di tích.</SPAN></DIV></BODY></HTML></div>
+
+### Title
+window_B7A32F33_A6BE_1C1F_41E4_37AD41EF08F7.title = Giới thiệu Đền Trúc – Ngũ Động Thi Sơn
+window_E9C38C76_E7E3_4643_916C_769FAA57D43B.title = Sơ đồ tham quan
+window_B6460038_A6BE_240A_41DE_3D88FA4F7C63.title = Thư viện ảnh
+window_B6028574_A6BE_2C1A_41E2_A314DAF89E82.title = Vị trí trên Google Maps
+
+## Skin
+
+### Label
+Label_1EE612CB_CA88_4D28_863C_E104D8E3E0D0.text = Tham quan 360° khu di tích
+Label_51C33558_0025_490F_AC41_97A4089B7F5A.text = ĐỀN TRÚC – NGŨ ĐỘNG THI SƠN
+
+### Tooltip
+IconButton_C1505F4B_A2CC_45AE_BA85_C72DBFC9DB8A.toolTip = Bật / tắt tự xoay
+IconButton_814B6ABF_0415_4DD8_B111_4532173805C3.toolTip = Google Maps
+IconButton_13F6B46E_4BF6_4E30_BEAE_BAF1F2CDC145.toolTip = Nhấn giữ để phóng to
+IconButton_AD1F0FEF_644E_4D08_8EFF_361004D17702.toolTip = Nhấn giữ để thu nhỏ
+IconButton_8B0B1E70_C7EF_4699_B869_5CFCB58679E2.toolTip = Sơ đồ tham quan
+IconButton_2EAD08B4_618E_4A9F_BB1E_B1C012183F33.toolTip = Thông tin
+IconButton_08D29D93_02CE_484D_A4DD_37CC1903B636.toolTip = Thư viện ảnh
+IconButton_6F39E7EF_B81D_47CD_A8DB_1601CCBD37C6.toolTip = Toàn màn hình (Esc để thoát)
+IconButton_78FBFCC7_DF6C_4C8B_8434_A83CAA9EDE91.toolTip = Về cổng chính
+
+## Tour
+
+### Description
+
+### Title
+tour.name = KHU DU LỊCH ĐỀN TRÚC NGŨ ĐỘNG THI SƠN
