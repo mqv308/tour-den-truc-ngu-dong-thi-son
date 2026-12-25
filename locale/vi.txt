@@ -236,3 +236,4 @@ IconButton_78FBFCC7_DF6C_4C8B_8434_A83CAA9EDE91.toolTip = Về cổng chính
 
 ### Title
 tour.name = KHU DU LỊCH ĐỀN TRÚC NGŨ ĐỘNG THI SƠN
+IconButton_B71C2D40_A6F6_1C1B_41E0_3C4D5E6F7A12.toolTip = Bật / tắt nhạc
